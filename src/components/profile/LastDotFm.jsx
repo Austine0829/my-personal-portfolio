@@ -130,11 +130,6 @@ function LastDotFm() {
           <h2 className="text-[10px] truncate">
             {track.artist}
           </h2>
-          {track.album && (
-            <p className="text-[10px] opacity-80 truncate">
-              {track.album}
-            </p>
-          )}
         </div>
       </div>
     </div>
