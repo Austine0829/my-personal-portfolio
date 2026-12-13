@@ -124,7 +124,7 @@ function LastDotFm() {
           <h1 className="text-[10px] truncate">
             ListenBrainz | Last played song...
           </h1>
-          <p className="text-[13px] font-bold truncate">
+          <p className="text-[13px] font-bold">
             {track.name}
           </p>
           <h2 className="text-[10px] truncate">
